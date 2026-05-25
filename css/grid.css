@@ -1,0 +1,36 @@
+:root {
+   --grid-width: 1140px;
+   --grid-gutter: 0.5em;
+}
+
+.container {
+   max-inline-size: calc(var(--grid-width) + var(--grid-gutter) * 2);
+   min-inline-size: calc(320px + var(--grid-gutter) * 2);
+   padding: 0 var(--grid-gutter);
+   margin: auto;
+}
+
+.row {
+   display: flex;
+   margin: 0 calc(var(--grid-gutter) * -1);
+}
+
+.col {
+   inline-size: fit-content;
+   padding-inline: var(--grid-gutter);
+}
+
+.col--lead {
+   flex: 1;
+}
+
+.col--center {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.col--right {
+   display: flex;
+   justify-content: right;
+}

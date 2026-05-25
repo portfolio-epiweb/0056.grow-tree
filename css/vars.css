@@ -1,0 +1,8 @@
+:root {
+   --bg-color: #2b474b;
+   --color: #fff;
+   --gray-color: #aeb4a6;
+   --green-color: #94de1d;
+   --index: calc(1vw + 1vh);
+   --transition: ease-in-out;
+}
